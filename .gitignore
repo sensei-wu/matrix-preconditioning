@@ -1,4 +1,8 @@
 # Byte-compiled / optimized / DLL files
+# ignore mac DS_Store files and folders
+.DS_Store
+
+
 __pycache__/
 *.py[codz]
 *$py.class
